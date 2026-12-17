@@ -1,0 +1,11 @@
+name = "hsi-garden-of-hopes"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "./dist"
+
+# Binding Cloudflare D1 Database
+# Jalankan: npx wrangler d1 create hsi-garden-db
+# Lalu ganti database_id di bawah dengan ID hasil perintah tersebut.
+[[d1_databases]]
+binding = "DB"
+database_name = "hsi-garden-db"
+database_id = "23f33919-0cc8-4355-b388-c51204b3c1b1"
