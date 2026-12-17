@@ -11,9 +11,16 @@ Aplikasi web 3D interaktif untuk PT Haeng Nam Sejahtera Indonesia (HSI).
 
 ## Instalasi & Deployment
 
-### 1. Pengembangan Lokal
+### 1. Kloning & Pengembangan Lokal
 ```bash
+# Kloning repositori
+git clone https://github.com/Yqueen12/madding.git
+cd madding
+
+# Pasang dependensi
 npm install
+
+# Jalankan server pengembangan lokal
 npm run dev
 ```
 
